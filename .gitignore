@@ -1,0 +1,42 @@
+# Eclipse
+
+.metadata/
+bin/
+.settings/
+.project
+.classpath
+
+# Java
+
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven
+
+target/
+
+# Logs
+
+*.log
+
+# VS Code
+
+.vscode/
+
+# IntelliJ IDEA
+
+.idea/
+*.iml
+
+# OS Files
+
+.DS_Store
+Thumbs.db
+
+# Database Credentials
+
+application.properties
+application.yml
+db.properties
